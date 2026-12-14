@@ -1,0 +1,11 @@
+/android/
+/DownKyi*.zip
+/.venv/
+/Downloads/
+/build/
+/dist/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*cookie*.txt
